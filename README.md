@@ -1,5 +1,10 @@
-# 🏦 Loan Approval — Logistic Regression Classifier
+# 🏦 Diganta Loan Approval — Logistic Regression Classifier
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange?logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-2.0+-150458?logo=pandas&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
 ---
 
@@ -131,7 +136,9 @@ The model performs **well above a random baseline** (ROC-AUC ≈ 0.5) and provid
 
 ---
 
+## 📄 License
 
+MIT © 2025
 
 ---
 
