@@ -1,4 +1,4 @@
-# 🏦 Diganta Loan Approval — Logistic Regression Classifier
+# 🏦 Loan Approval — Logistic Regression Classifier
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange?logo=scikit-learn&logoColor=white)
